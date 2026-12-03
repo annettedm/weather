@@ -1,0 +1,3 @@
+This is a script to get data from a https://lpo.dt.navy.mil on the weather for a certain period of time. 
+There is a zip-file for the historical weather data, where one can view air temperature, wind speed and barometric pressure for the given period of time. 
+The script downloads the archive, unzips it and gets the median and mean data for air temperature, wind speed and barometric pressure at a date range that a user selects. 
